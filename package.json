@@ -46,7 +46,7 @@
   },
   "dependencies": {
     "confusing-browser-globals": "^1.0.10",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jest": "^29.16.6",
     "eslint-plugin-jsx-a11y": "^6.10.2",
